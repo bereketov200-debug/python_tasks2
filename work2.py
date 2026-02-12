@@ -1,3 +1,2 @@
-a, b = map(int, input("Введи два числа через запятую: ").split(','))
-res = a + b
-print(f"Сумма {a} и {b} равна {res}")
+num = int(input("Введи число: "))
+print("В диапазоне" if 10 <= num <= 20 else "Вне диапазона")
