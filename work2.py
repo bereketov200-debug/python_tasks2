@@ -1,3 +1,3 @@
-num = int(input("Введи число: "))
-if not num:
-    print("Это ноль")
+for i in range(1, 11):
+    print(2*i, end=" ")
+print()
