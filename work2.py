@@ -1,2 +1,3 @@
-a, b = map(int, input("Введи два числа: ").split(','))
-print((a+b)/2)
+login = input("Введи логин: ")
+if login != "admin":
+    print("Доступ запрещен")
