@@ -1,3 +1,2 @@
-word, n = input("Введи слово и число через запятую: ").split(',')
-n = int(n)
-print(" ".join([word]*n))
+a, b = map(int, input("Введи два числа через запятую: ").split(','))
+print(max(a, b))
