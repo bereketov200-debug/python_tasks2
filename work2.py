@@ -1,4 +1,2 @@
-while True:
-    text = input("Введи текст: ")
-    if text.lower() == "стоп":
-        break
+num = int(input("Введи число: "))
+print(f"Результат: {num*10}")
