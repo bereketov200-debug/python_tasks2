@@ -1,4 +1,7 @@
-price = float(input("Введи сумму покупки: "))
-if price > 1000:
-    price *= 0.9
-print(price)
+score = int(input("Введи балл (1-5): "))
+if score == 5:
+    print("Отлично")
+elif score == 4:
+    print("Хорошо")
+else:
+    print("Старайся")
