@@ -1,3 +1,4 @@
-for i in range(1, 11):
-    print(2*i, end=" ")
-print()
+price = float(input("Введи сумму покупки: "))
+if price > 1000:
+    price *= 0.9
+print(price)
