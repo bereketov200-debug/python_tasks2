@@ -1,3 +1,3 @@
-N = int(input("Введи число N: "))
-sum_total = sum(range(1, N+1))
-print(sum_total)
+for i in range(2, 11, 2):
+    print(i, end=" ")
+print()
