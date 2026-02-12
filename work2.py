@@ -1,2 +1,7 @@
-a, b = map(int, input("Введи два числа через запятую: ").split(','))
-print(max(a, b))
+num = int(input("Введи число: "))
+if num > 0:
+    print("Плюс")
+elif num < 0:
+    print("Минус")
+else:
+    print("Ноль")
