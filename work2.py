@@ -1,3 +1,2 @@
-word = input("Введи слово: ")
-if word.lower().startswith("а"):
-    print("Начинается на А")
+num = int(input("Введи число: "))
+print("Счастливое число!" if num == 7 else "Обычное число")
