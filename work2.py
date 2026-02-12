@@ -1,2 +1,3 @@
-age = int(input("Введи число: "))
-print("Доступ разрешен" if age >= 18 else "Маловат еще")
+word, n = input("Введи слово и число через запятую: ").split(',')
+n = int(n)
+print(" ".join([word]*n))
