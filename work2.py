@@ -1,2 +1,2 @@
-num = int(input("Введи число: "))
-print(f"Результат: {num*10}")
+text = input("Введи строку: ")
+print("Пусто" if not text else "Текст есть")
