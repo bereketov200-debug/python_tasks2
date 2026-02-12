@@ -1,3 +1,5 @@
-a, b = map(int, input("Введи два числа: ").split(','))
-if a > 0 and b > 0:
-    print(a*b)
+N = int(input("Введи число N: "))
+while N >= 0:
+    print(N, end=" ")
+    N -= 1
+print()
