@@ -1,3 +1,3 @@
-for i in range(2, 11, 2):
-    print(i, end=" ")
-print()
+word = input("Введи слово: ")
+if "а" in word:
+    print("Найдена")
