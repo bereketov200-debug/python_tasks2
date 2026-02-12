@@ -1,2 +1,2 @@
-a, b = map(int, input("Введи два числа: ").split(','))
-print(abs(a-b))
+name, prof = input("Введи имя и профессию через запятую: ").split(',')
+print(f"{name} — это отличный {prof}!")
