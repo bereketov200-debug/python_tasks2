@@ -1,2 +1,2 @@
-num = int(input("Введи число: "))
-print("Четное" if num % 2 == 0 else "Нечетное")
+name = input("Введи имя: ")
+print(f"Привет, {name}!")
