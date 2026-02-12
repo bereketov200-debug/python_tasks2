@@ -1,3 +1,2 @@
-for i in range(5, 0, -1):
-    print(i, end=" ")
-print()
+day = input("Введи день недели: ").lower()
+print("Выходной" if day in ["суббота", "воскресенье"] else "Работа")
